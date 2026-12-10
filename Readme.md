@@ -93,7 +93,7 @@ The executable is `build\Release\streamer.exe`.
 
 ## Run
 
-Put `.env` and `nifty50-keys.json` in the folder you run from.
+Put `.env` and [`nifty50-keys.json`](nifty50-keys.json) in the folder you run from.
 
 Windows (Visual Studio build):
 
