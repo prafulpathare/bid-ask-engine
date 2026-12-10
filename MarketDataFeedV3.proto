@@ -1,0 +1,60 @@
+// Trimmed-down version of Upstox's MarketDataFeedV3.proto.
+// Only the messages/fields this program reads are declared; protobuf skips
+// everything else on the wire, so this is safe. Field NUMBERS must match
+// Upstox's official file (https://upstox.com/developer/api-documentation/).
+syntax = "proto3";
+
+package upstox_v3;
+
+enum Type {
+  initial_feed = 0;
+  live_feed    = 1;
+  market_info  = 2;
+}
+
+message LTPC {
+  double ltp = 1;
+  int64  ltt = 2;
+  int64  ltq = 3;
+  double cp  = 4;
+}
+
+message Quote {
+  int64  bidQ = 1;
+  double bidP = 2;
+  int64  askQ = 3;
+  double askP = 4;
+}
+
+message MarketLevel {
+  repeated Quote bidAskQuote = 1;
+}
+
+message MarketFullFeed {
+  LTPC        ltpc        = 1;
+  MarketLevel marketLevel = 2;
+}
+
+message IndexFullFeed {
+  LTPC ltpc = 1;
+}
+
+message FullFeed {
+  oneof FullFeedUnion {
+    MarketFullFeed marketFF = 1;
+    IndexFullFeed  indexFF  = 2;
+  }
+}
+
+message Feed {
+  oneof FeedUnion {
+    LTPC     ltpc     = 1;
+    FullFeed fullFeed = 2;
+  }
+}
+
+message FeedResponse {
+  Type              type      = 1;
+  map<string, Feed> feeds     = 2;
+  int64             currentTs = 3;
+}

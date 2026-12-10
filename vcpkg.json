@@ -1,0 +1,11 @@
+{
+  "name": "upstox-streamer",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "boost-asio",
+    "boost-beast",
+    "openssl",
+    "protobuf",
+    "nlohmann-json"
+  ]
+}
