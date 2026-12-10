@@ -59,7 +59,7 @@ You can also set `ACCESS_TOKEN` as a normal environment variable. A variable tha
 
 `nifty50-keys.json` is a JSON array of Upstox instrument keys. The file in this repo is only a two-entry placeholder. Replace it with your full list. If you have the original `nifty50-keys.js` module (exporting an array), convert it with:
 
-```
+```sh
 node -e "console.log(JSON.stringify(require('./nifty50-keys'),null,2))" > nifty50-keys.json
 ```
 
@@ -84,7 +84,6 @@ Requires Visual Studio 2022 (or Build Tools) with the **Desktop development with
 
 ```sh
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64  -DCMAKE_TOOLCHAIN_FILE="C:/vcpkg/scripts/buildsystems/vcpkg.cmake"  -DVCPKG_TARGET_TRIPLET=x64-windows-static-md
-
 cmake --build build --config Release
 ```
 
