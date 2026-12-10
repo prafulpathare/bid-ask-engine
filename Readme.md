@@ -129,3 +129,6 @@ If a build leaves a stale cache (for example after switching generators), delete
 - Ctrl+C stops the program without sending a WebSocket close frame.
 - Only `NSE_EQ`-style equity feeds with full market data are printed. Index feeds are skipped.
 - This program only reads market data. It does not place orders.
+
+## Contributors
+1. Praful Pathare - Primary Contact
