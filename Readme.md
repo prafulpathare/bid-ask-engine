@@ -35,13 +35,13 @@ Index instruments and market-info messages are ignored, as in the original scrip
 
 | File | Purpose |
 |------|---------|
-| `main.cpp` | The whole program: authorize, connect, subscribe, decode, print, reconnect |
-| `MarketDataFeedV3.proto` | Trimmed protobuf schema for the feed (only the fields this program reads) |
-| `win_certs.cpp` / `.hpp` | Windows only: loads the Windows certificate store into OpenSSL |
-| `CMakeLists.txt` | Build configuration |
-| `vcpkg.json` | Dependency list for vcpkg (Windows/MSVC builds) |
-| `nifty50-keys.json` | Instrument keys to subscribe to (JSON array of strings) |
-| `.env.example` | Template for your access token |
+| [main.cpp](/main.cpp) | The whole program: authorize, connect, subscribe, decode, print, reconnect |
+| [MarketDataFeedV3.proto](/MarketDataFeedV3.proto) | Trimmed protobuf schema for the feed (only the fields this program reads) |
+| [win_certs.cpp](/win_certs.cpp) / [win_certs.hpp](/win_certs.hpp) | Windows only: loads the Windows certificate store into OpenSSL |
+| [CMakeLists.txt](/CMakeLists.txt) | Build configuration |
+| [vcpkg.json](/vcpkg.json) | Dependency list for vcpkg (Windows/MSVC builds) |
+| [nifty50-keys.json](/nifty50-keys.json) | Instrument keys to subscribe to (JSON array of strings) |
+| [.env]() | Template for your access token |
 
 ## Configuration
 
